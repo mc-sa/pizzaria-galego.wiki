@@ -22,3 +22,5 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar....
 # Recursos do produto
 ##  Manter produtos, pizzaria, funcionários, clientes e pedidos
 O sistema vai manter informações de cadastro dos produtos, pizzarias, funcionários, clientes e pedidos.
+## Avaliar pedidos
+Permite o cliente avaliar os pedidos realizados
