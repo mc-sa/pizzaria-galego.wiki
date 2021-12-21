@@ -20,7 +20,7 @@ Qual a oportunidade
 ## Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar....
 # Recursos do produto
-1.##  Manter produtos,pizzaria,funcionários
+##  Manter produtos,pizzaria,funcionários
 O sistema vai manter informações de cadastro dos produtos, pizzarias, funcionários, clientes e pedidos.
 2. Função 2
 3. Função 3
