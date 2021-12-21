@@ -7,11 +7,11 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## Oportunidade
 Qual a oportunidade
 ## Instrução do problema
-| **O problema seria**  |  conteúdo  |
+| **O problema seria**  | dificuldade de controle e gerenciamento da Pizzaria do Galego  |
 | ------------------- | ------------------- |
-|  **que afeta** |  Célula de conteúdo |
-|  **cujo impacto é**|  Célula de conteúdo |
-|  **e uma boa solução seria** |  Célula de conteúdo |
+|  **que afeta** |  Galego e seus clientes |
+|  **cujo impacto é**|  perdas de clientes e do controle dos lucros e despesas|
+|  **e uma boa solução seria** |  um app para gerenciar os pedidos dos clientes e uma solução web para gerenciamento interno |
 
 ## Instrução de posição do produto
 
