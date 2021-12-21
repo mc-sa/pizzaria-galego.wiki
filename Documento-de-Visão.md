@@ -13,9 +13,6 @@ Qual a oportunidade
 |  **cujo impacto é**|  perdas de clientes e do controle dos lucros e despesas|
 |  **e uma boa solução seria** |  um app para gerenciar os pedidos dos clientes e uma solução web para gerenciamento interno |
 
-## Instrução de posição do produto
-
-
 # Visão geral do produto
 ## Perspectiva do Produto
 O sistema irá oferecer uma maneira informatizada e eficiente de controlar....
